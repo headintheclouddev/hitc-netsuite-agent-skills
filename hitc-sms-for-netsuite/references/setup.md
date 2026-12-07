@@ -97,7 +97,7 @@ When the record is a transaction, the SMS Message is linked to it and appears on
 From 1.3.11, customers' server scripts send texts with the public `hitc_sms_api` module:
 
 ```javascript
-define(['N/log', '/SuiteApps/com.headintheclouddev.hitcsms/hitc_sms_api'], (log, hitcSms) => {
+define(['N/log', '/SuiteBundles/Bundle 349372/com.headintheclouddev.hitcsms/hitc_sms_api'], (log, hitcSms) => {
   const result = hitcSms.sendSMS({ message: 'Your order has shipped', recipientId: 1438 });
   if (!result.success) log.error('SMS not sent', result.message);
 });
